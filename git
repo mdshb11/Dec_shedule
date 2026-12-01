@@ -1,41 +1,30 @@
-# Linux usefull command...
+#Git commands
 
-ifconfig
-free, df -h
-top, htop
-ps -a, kill -9 pid, ps -u, ps aux | grep nginx
-hostname -I, ip a 
-nslookup google.com
-ss -a #all ports
-nano, vi, vim
-mkdir, rmdir, mv, rm -rf
-rsync -zvhs src des OR rsysc -rvhs src server2
-cp -rvf abc abz
-scp -i key.pem autodata.sh ubuntu@44.203.49.208:/home/ubuntu
-scp -i autodata.sh ubuntu@44.203.49.208:~
+git status
+git pull 
+git fetch
+git rebase
 
-sudo chmod 644 /mydir/abc.txt --r=4 w=2 x=1 no=0       rwxrwxrwx 777 
-sudo chown ubuntu /user/ubuntu/abc 
-sudo chgrp ubuntu /user/ubuntu/abc
-sudo chown testuser:analyst /user/ubuntu/abc ---change both  user:group
+git add .
+git restore --staged .
 
-files commands-	cat, tac, touch, file, whatis, pwd, cd, man, ls, history
-head -n 15 abc.txt
-tail -n 20 abc.txt
+git commit -m "mycommit"
+git commit -a -m "mycommit"
+git add . && git commit -m "A"
+git reset --soft HEAD~1 
 
-echo "This is a random my world" | sudo tee -a file1 file2 ----- -a is append
-grep -in shb /home/ubuntu/file.txt
-ls -l /usr/bin | grep shb, ls -lrt, ls-lrth
+git push
+git push -u origin main
 
-find /ubuntu/abc -name xyz.txt,	find /path -type d -name dirame
+git branch 
+git branch -r OR -a
 
-sed 's/error/warn/g' dir/file.log --- show just
-sed -i 's/error/warn/g' dir/file.log --- replace error with warn
-sed -n '10,20p' filename.txt 
-sed -n '/error/p' dir/file.log ----- print only lines with "error"
-sed 's/error/warn/gi' dir/file.log ----- i for case sesitive, Error also replace with warn
-sed -i '1i helm commands' file - insert helm commands at line 1
-
-ln -s /usr/home/file.txt  
-ln -s /usr/home/file.txt fileS.txt  
-ln /usr/home/file.txt
+git branch newbranch
+git switch newbranch
+git clone url
+git branch -d newbranch
+git push origin --delete newbranch
+git remote add origin url
+git branch -M main
+git log
+git diff origin/24_nov..24_nov
