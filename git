@@ -15,6 +15,9 @@ git reset --soft HEAD~1
 
 git push
 git push -u origin main
+git pull --rebase origin main
+git add .
+git rebase --continue
 
 git branch 
 git branch -r OR -a
