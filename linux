@@ -8,11 +8,7 @@ hostname -I, ip a
 nslookup google.com
 ss -a #all ports
 nano, vi, vim
-<<<<<<< HEAD
 mkdir, rmdir, mv, rm -rf , mkdir -p project/dev/app mkdir -pvm 755 /tmp/test/demo
-=======
-mkdir, rmdir, mv, rm -rf , mkdir -pvm 755 /tmp/test/demo
->>>>>>> linux
 rsync -zvhs src des OR rsysc -rvhs src server2
 cp -rvf abc abz
 scp -i key.pem autodata.sh ubuntu@44.203.49.208:/home/ubuntu
