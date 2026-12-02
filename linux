@@ -3,7 +3,7 @@
 ifconfig
 free, df -h
 top, htop
-ps -a, kill -9 pid, ps -u, ps aux | grep nginx
+ps -a, kill -9 pid, ps -u, ps aux | grep nginx ,  ps aux | grep " D "
 hostname -I, ip a 
 nslookup google.com
 ss -a #all ports
