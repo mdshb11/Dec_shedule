@@ -1,1 +1,45 @@
 # docker commands
+
+docker ps -a
+docker build -t appimage .
+docker run -d -p 80:80 -name container appimage
+docekr images 
+docker rmi appimage
+docekr rm container
+docker network list
+docker exec -it container /bin/bash
+docker start container
+docker stop container
+docker network create mynetwork
+docker system prune -a
+
+# docker-compose commands
+docker-compose -f compose.yml up -d
+
+yml..
+
+services:
+  frontend:
+    image: nginx
+    container_name: shoib-frontend
+    ports: 
+      - "80:80"
+    networks:
+      - mynetwork
+  backend:
+    build: ./backend
+    container_name: shoib-backend
+    ports:
+      - "5000:5000"
+    networks:
+      - mynetwork
+  database:
+    image: mysql:8
+    container_name: shoib-database
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: mydatabase
+      MYSQL_USER: shoib
+      MYSQL_PASSWORD: root
+
+

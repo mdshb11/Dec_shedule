@@ -1,0 +1,43 @@
+# kebernetes yaml
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: shoib-deployment
+spec:
+  replicas: 3
+    selector:
+        matchLabels:
+            app: shoib-app
+  template:
+    metadata:
+      labels:
+        app: shoib-app
+    spec:
+      containers:
+        - name: shoib-container
+          image: shoib-image:latest
+          ports:
+           - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: shoib-service
+spec:
+  selector:
+    app: shoib-app
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+
+# kubectl commands
+
+kubectl apply -f deployment.yaml
+kubectl get pods
+kubectl get services
+kubectl get nodes
+kubectl get events
+
+kubectl describe pod <pod-name>
