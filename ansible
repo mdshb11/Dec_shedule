@@ -1,0 +1,22 @@
+# ansible commands
+
+ansible-inventory --list
+
+ansible all -a 'uptime'
+ansible all -a "uptime"
+ansible devlopers -a 'date'
+
+ansible all -m ping                              
+ansible webservers -m shell -a "uptime"          
+ansible dbservers -m apt -a "name=nginx state=present" --become
+ansible all -m setup                            
+ansible all -m file -a "path=/tmp/test state=directory"
+
+ansible-inventory --list                        
+ansible-inventory --host hostname              
+
+ansible-playbook playbook.yml                    
+ansible-playbook playbook.yml -i inventory.ini   
+ansible-playbook playbook.yml --check           
+ansible-playbook playbook.yml --diff             
+ansible-playbook playbook.yml --limit web1   
