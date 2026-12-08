@@ -39,8 +39,12 @@ kubectl get pods
 kubectl get services
 kubectl get nodes
 kubectl get events
-aws eks update-kubeconfig --region ap-south-1 --name my-eks-cluster
 
+# Connect to EKS cluster from jump server
+
+aws eks update-kubeconfig --region us-east-1 --name shbeks-cluster
+
+# AWS Cloud Regions
 ap-south-1 – Mumbai, India
 ap-south-2 – Hyderabad, India
 us-east-1 – N. Virginia, USA
@@ -52,4 +56,6 @@ eu-central-1 – Frankfurt, Germany
 ap-southeast-1 – Singapore
 
 kubectl describe pod <pod-name>
-aws eks update-kubeconfig --region ap-south-1 - - clustername pathnex
+aws eks update-kubeconfig --region ap-south-2 --name pathnex-cluster
+kubectl get nodes 
+kubectl get pods 

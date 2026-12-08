@@ -16,7 +16,7 @@ docker system prune -a
 # docker-compose commands
 docker-compose -f compose.yml up -d
 
-yml..
+ Docker compose file yml..
 
 services:
   frontend:

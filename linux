@@ -19,7 +19,7 @@ sudo chown ubuntu /user/ubuntu/abc
 sudo chgrp ubuntu /user/ubuntu/abc
 sudo chown testuser:analyst /user/ubuntu/abc ---change both  user:group
 
-files commands-	cat, tac, touch, file, whatis, pwd, cd, man, ls, history
+files commands-	cat, tac, touch, file, whatis, pwd, cd, man, ls, history, tree
 head -n 15 abc.txt
 tail -n 20 abc.txt
 

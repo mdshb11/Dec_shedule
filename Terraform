@@ -1,4 +1,10 @@
 # terraform commands 
 
 terraform init 
+terraform fmt 
+terraform validate 
+terraorm plan 
+terraform apply
+terraform apply --auto-approve
+terraform destroy
 
