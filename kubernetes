@@ -41,3 +41,4 @@ kubectl get nodes
 kubectl get events
 
 kubectl describe pod <pod-name>
+aws eks update-kube-config --region ap-south-1 - - clustername pathnex
