@@ -1,4 +1,6 @@
-# ansible commands
+
+# ansible add-hoc commands
+
 
 ansible-inventory --list
 
@@ -20,3 +22,49 @@ ansible-playbook playbook.yml -i inventory.ini
 ansible-playbook playbook.yml --check           
 ansible-playbook playbook.yml --diff             
 ansible-playbook playbook.yml --limit web1   
+
+# Common Modules
+- ping – Connectivity
+- copy – Copy files
+- file – Create/delete files
+- yum / apt – Install packages
+- service – Start/stop services
+- user – Manage users
+- command – Runs commands (no shell features)
+- shell – Runs shell commands (supports pipes, redirects)
+
+# Real-Time DevOps Use Cases
+- Install packages on multiple servers.
+- Configure Nginx/Apache.
+- Deploy applications.
+- Create users.
+- Restart services.
+- Backup configuration files.
+- Patch servers.
+- Configure HAProxy.
+- Automate Docker and Kubernetes deployments.
+
+# playbook httpd.yml
+
+# command
+
+ansible-playbook httpd.yml
+
+-yaml
+
+---
+- name: install and enable HTTPD Service
+  hosts: webservers
+  become: yes
+ 
+  tasks:
+	- name: install httpd service
+	  yum:
+	     name: httpd 
+	     state: present
+	
+	- name: enable httpd service
+	  service:
+	     name: httpd enable
+	     state: started
+	     enable: yes      
