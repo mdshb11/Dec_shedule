@@ -68,3 +68,22 @@ ansible-playbook httpd.yml
 	     name: httpd enable
 	     state: started
 	     enable: yes      
+
+# Loop Use case
+
+---
+- name: Install multiple packages
+  hosts: webservers
+  become: yes
+
+  tasks:
+    - name: Install httpd, nginx and git
+      yum:
+        name: "{{ item }}"
+        state: present
+      loop:
+        - httpd
+        - nginx
+        - git
+
+Cmd - ansible-playbook install-packages.yml
