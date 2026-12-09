@@ -1,5 +1,6 @@
 
-# ansible commands
+# ansible add-hoc commands
+
 
 ansible-inventory --list
 
@@ -50,6 +51,7 @@ ansible-playbook playbook.yml --limit web1
 ansible-playbook httpd.yml
 
 -yaml
+
 ---
 - name: install and enable HTTPD Service
   hosts: webservers
@@ -66,5 +68,3 @@ ansible-playbook httpd.yml
 	     name: httpd enable
 	     state: started
 	     enable: yes      
-
-
