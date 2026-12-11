@@ -60,3 +60,46 @@ aws eks update-kubeconfig --region ap-south-2 --name pathnex-cluster
 kubectl get nodes 
 kubectl get pods 
 
+# Kubernetes Commands
+alias k='kubectl'
+alias kgp='kubectl get pods'
+alias kgs='kubectl get svc'
+alias kgd='kubectl get deployments'
+alias kgn='kubectl get nodes'
+alias kgns='kubectl get namespaces'
+alias kgnp='kubectl get networkpolicies'
+alias kgall='kubectl get all'
+alias kdp='kubectl describe pod'
+alias kdd='kubectl describe deployment'
+alias kdf='kubectl delete -f'
+alias kaf='kubectl apply -f'
+alias kl='kubectl logs'
+alias kex='kubectl exec -it'
+alias kctx='kubectl config current-context'
+alias ktp='kubectl top po'                       # Pods in the 'dev' namespace
+alias ktan='kubectl top po --all-namespaces'     # Pods in all namespaces
+alias ktn='kubectl top node'                     # All nodes
+
+### Save Permenently in this file
+nano ~/.bashrc
+source ~/.bashrc
+
+### Use commands with alias
+
+kgp -A
+kgn
+kaf deployment.yaml
+kdf deployment.yaml
+kl nginx-pod
+kex nginx-pod -- /bin/bash
+
+kubectl top po -n dev          # Pods in the 'dev' namespace
+kubectl top po --all-namespaces # Pods in all namespaces
+kubectl top po --sort-by=cpu    # Sort by CPU usage
+kubectl top po --sort-by=memory # Sort by memory usage
+
+kubectl top node                     # All nodes
+kubectl top node <node-name>         # Specific node
+kubectl top node --sort-by=cpu       # Sort by CPU usage
+kubectl top node --sort-by=memory    # Sort by memory usage
+
