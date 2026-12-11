@@ -1,0 +1,41 @@
+# Replace first occurrence
+sed 's/old/new/' file
+
+# Replace all occurrences
+sed 's/old/new/g' file
+
+# Edit file directly
+sed -i 's/old/new/g' file
+
+# Delete a line
+sed '5d' file
+
+# Delete empty lines
+sed '/^$/d' file
+
+# Print specific line
+sed -n '5p' file
+
+# Print line range
+sed -n '5,10p' file
+
+# Replace only on line 5
+sed '5s/old/new/' file
+
+# Insert text before line 5
+sed '5i New Line' file
+
+# Append text after line 5
+sed '5a New Line' file
+
+# Replace entire line 5
+sed '5c New Content' file
+
+# Delete lines 5 to 10
+sed '5,10d' file
+
+# Show only matching lines
+sed -n '/error/p' file
+
+# Replace using regex
+sed -E 's/[0-9]+/NUMBER/g' file
