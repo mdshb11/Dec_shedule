@@ -5,6 +5,7 @@ free, df -h
 top, htop
 ps -a, kill -9 pid, ps -u, ps aux | grep nginx ,  ps aux | grep " D "
 hostname -I, ip a 
+uname -a   # OS Full details
 nslookup google.com
 ss -a #all ports
 nano, vi, vim
