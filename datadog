@@ -1,3 +1,5 @@
+#datadog commands 
+
 sudo systemctl stop datadog-agent 
 sudo systemctl start datadog-agent
 sudo usermod -a -G docker dd-agent
