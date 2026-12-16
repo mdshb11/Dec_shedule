@@ -40,7 +40,7 @@ spec:
   type: ClusterIP
 ```
 
-# NodePort
+## NodePort
 ```
 
 apiVersion: v1
@@ -59,7 +59,7 @@ spec:
 
 ```
 
-# LoadBalancer
+## LoadBalancer
 ```
 apiVersion: v1
 kind: Service
