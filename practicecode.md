@@ -1,17 +1,15 @@
-# kubernetes deployment file
+# Kubernetes deployment file
+'''yaml
+
 apiVersion: apps/v1
 kind: Deployment
-
 metadata:
   name: shb-app
-
 spec:
   replicas: 5
-
   selector:
     matchLabels:
       app: shb-app
-
   template:
     metadata:
       labels:
@@ -24,7 +22,9 @@ spec:
             - containerPort: 80
 
 
-# service
+# Service
+'''yaml
+
 apiVersion: v1
 kind: Service
 metadata:
