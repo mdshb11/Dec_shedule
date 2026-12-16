@@ -6,9 +6,9 @@ metadata:
   name: shoib-deployment
 spec:
   replicas: 3
-    selector:
-        matchLabels:
-            app: shoib-app
+  selector:
+      matchLabels:
+          app: shoib-app
   template:
     metadata:
       labels:
