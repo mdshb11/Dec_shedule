@@ -1,5 +1,5 @@
 # Kubernetes deployment file
-```yaml
+```
 
 apiVersion: apps/v1
 kind: Deployment
@@ -22,8 +22,8 @@ spec:
             - containerPort: 80
 
 ```
-# Service
-```yaml
+# Service ClusterIP, NodePort and LoadBalancer
+```
 
 apiVersion: v1
 kind: Service
@@ -37,4 +37,39 @@ spec:
       port: 80
       targetPort: 80
   type: ClusterIP
+```
+
+# NodePort
+```
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: shb-service
+spec:
+  selector:
+    app: shb-app
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+      nodePort: 30080
+  type: NodePort
+
+```
+
+# LoadBalancer
+```
+apiVersion: v1
+kind: Service
+metadata:
+  name: shb-service
+spec:
+  selector:
+    app: shb-app
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+  type: Loadbalancer
   
