@@ -1,5 +1,5 @@
 # Kubernetes deployment file
-'''yaml
+```yaml
 
 apiVersion: apps/v1
 kind: Deployment
@@ -21,9 +21,9 @@ spec:
           ports:
             - containerPort: 80
 
-
+```
 # Service
-'''yaml
+```yaml
 
 apiVersion: v1
 kind: Service
