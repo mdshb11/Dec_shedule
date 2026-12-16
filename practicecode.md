@@ -24,7 +24,7 @@ spec:
 ```
 # Service ClusterIP, NodePort and LoadBalancer
 ## ClusterIP
-```
+```yaml
 
 apiVersion: v1
 kind: Service
@@ -41,7 +41,7 @@ spec:
 ```
 
 ## NodePort
-```
+```yaml
 
 apiVersion: v1
 kind: Service
@@ -60,7 +60,7 @@ spec:
 ```
 
 ## LoadBalancer
-```
+```yaml
 apiVersion: v1
 kind: Service
 metadata:
