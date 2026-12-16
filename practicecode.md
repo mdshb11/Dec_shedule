@@ -1,5 +1,5 @@
 # Kubernetes deployment file
-```
+```yaml
 
 apiVersion: apps/v1
 kind: Deployment
@@ -23,6 +23,7 @@ spec:
 
 ```
 # Service ClusterIP, NodePort and LoadBalancer
+## ClusterIP
 ```
 
 apiVersion: v1
