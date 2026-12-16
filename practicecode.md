@@ -1,18 +1,40 @@
 # kubernetes deployment file
-apiVersion: v1/apps
-kind: Deployements
-metadata: 
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
   name: shb-app
+
 spec:
-  replica: 5
+  replicas: 5
+
+  selector:
+    matchLabels:
+      app: shb-app
+
   template:
-    lables:
-      matchlables:
-        name: shb-app
-  containers:
-    name: shb-app
-    image: shb-app/latast
-    containerPort:
-      ports: 
-        80:80
-    
+    metadata:
+      labels:
+        app: shb-app
+    spec:
+      containers:
+        - name: shb-app
+          image: shb-app:latest
+          ports:
+            - containerPort: 80
+
+
+# service
+apiVersion: v1
+kind: Service
+metadata:
+  name: shb-service
+spec:
+  selector:
+    app: shb-app
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+  type: ClusterIP
+  
